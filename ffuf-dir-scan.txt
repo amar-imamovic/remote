@@ -1,0 +1,54 @@
+# FFUF Report
+
+  Command line : `ffuf -u http://10.129.230.172/FUZZ -w /usr/share/seclists/Discovery/Web-Content/raft-large-directories.txt -H Host: 10.129.230.172 -ac -v -o ffuf-dir-scan.txt -of md`
+  Time: 2026-07-20T17:09:22Z
+
+  | FUZZ | URL | Redirectlocation | Position | Status Code | Content Length | Content Words | Content Lines | Content Type | Duration | ResultFile | ScraperData | Ffufhash
+  | :- | :-- | :--------------- | :---- | :------- | :---------- | :------------- | :------------ | :--------- | :----------- | :------------ | :-------- |
+  | contact | http://10.129.230.172/contact |  | 29 | 200 | 7880 | 828 | 125 | text/html; charset=utf-8 | 515.949964ms |  |  | a3d871d
+  | install | http://10.129.230.172/install | /umbraco/ | 51 | 302 | 126 | 6 | 4 | text/html; charset=utf-8 | 210.693876ms |  |  | a3d8733
+  | blog | http://10.129.230.172/blog |  | 50 | 200 | 5001 | 1249 | 138 | text/html; charset=utf-8 | 958.365323ms |  |  | a3d8732
+  | home | http://10.129.230.172/home |  | 130 | 200 | 6703 | 1807 | 188 | text/html; charset=utf-8 | 940.226044ms |  |  | a3d8782
+  | products | http://10.129.230.172/products |  | 175 | 200 | 5338 | 1307 | 130 | text/html; charset=utf-8 | 987.073051ms |  |  | a3d87af
+  | product | http://10.129.230.172/product |  | 235 | 500 | 3420 | 774 | 81 | text/html; charset=utf-8 | 1.045075311s |  |  | a3d87eb
+  | Install | http://10.129.230.172/Install | /umbraco/ | 321 | 302 | 126 | 6 | 4 | text/html; charset=utf-8 | 711.041939ms |  |  | a3d87141
+  | intranet | http://10.129.230.172/intranet |  | 310 | 200 | 3313 | 683 | 117 | text/html; charset=utf-8 | 2.423259277s |  |  | a3d87136
+  | people | http://10.129.230.172/people |  | 751 | 200 | 6739 | 2109 | 168 | text/html; charset=utf-8 | 151.490568ms |  |  | a3d872ef
+  | Home | http://10.129.230.172/Home |  | 778 | 200 | 6703 | 1807 | 188 | text/html; charset=utf-8 | 188.737615ms |  |  | a3d8730a
+  | Products | http://10.129.230.172/Products |  | 963 | 200 | 5338 | 1307 | 130 | text/html; charset=utf-8 | 1.03289085s |  |  | a3d873c3
+  | umbraco | http://10.129.230.172/umbraco |  | 904 | 200 | 4040 | 710 | 96 | text/html; charset=utf-8 | 2.003802965s |  |  | a3d87388
+  | Blog | http://10.129.230.172/Blog |  | 987 | 200 | 5011 | 1249 | 138 | text/html; charset=utf-8 | 1.165756s |  |  | a3d873db
+  | master | http://10.129.230.172/master |  | 1012 | 500 | 3420 | 774 | 81 | text/html; charset=utf-8 | 561.815349ms |  |  | a3d873f4
+  | about-us | http://10.129.230.172/about-us |  | 828 | 200 | 5441 | 1232 | 162 | text/html; charset=utf-8 | 9.047523963s |  |  | a3d8733c
+  | Product | http://10.129.230.172/Product |  | 1460 | 500 | 3420 | 774 | 81 | text/html; charset=utf-8 | 682.459017ms |  |  | a3d875b4
+  | Contact | http://10.129.230.172/Contact |  | 1519 | 200 | 7880 | 828 | 125 | text/html; charset=utf-8 | 245.728236ms |  |  | a3d875ef
+  | INSTALL | http://10.129.230.172/INSTALL | /umbraco/ | 1840 | 302 | 126 | 6 | 4 | text/html; charset=utf-8 | 441.722779ms |  |  | a3d87730
+  | person | http://10.129.230.172/person |  | 1768 | 200 | 2741 | 503 | 82 | text/html; charset=utf-8 | 2.213815942s |  |  | a3d876e8
+  | Master | http://10.129.230.172/Master |  | 2065 | 500 | 3420 | 774 | 81 | text/html; charset=utf-8 | 319.916622ms |  |  | a3d87811
+  | Intranet | http://10.129.230.172/Intranet |  | 2242 | 200 | 3313 | 683 | 117 | text/html; charset=utf-8 | 283.802112ms |  |  | a3d878c2
+  | People | http://10.129.230.172/People |  | 3915 | 200 | 6739 | 2109 | 168 | text/html; charset=utf-8 | 104.032479ms |  |  | a3d87f4b
+  | Person | http://10.129.230.172/Person |  | 4267 | 200 | 2741 | 503 | 82 | text/html; charset=utf-8 | 427.535193ms |  |  | a3d8710ab
+  | ‎ | http://10.129.230.172/‎ |  | 8607 | 200 | 6693 | 1807 | 188 | text/html; charset=utf-8 | 255.507444ms |  |  | a3d87219f
+  | HOME | http://10.129.230.172/HOME |  | 8709 | 200 | 6703 | 1807 | 188 | text/html; charset=utf-8 | 92.133079ms |  |  | a3d872205
+  | BLOG | http://10.129.230.172/BLOG |  | 9724 | 200 | 5011 | 1249 | 138 | text/html; charset=utf-8 | 200.478741ms |  |  | a3d8725fc
+  | About-Us | http://10.129.230.172/About-Us |  | 11078 | 200 | 5451 | 1232 | 162 | text/html; charset=utf-8 | 115.206476ms |  |  | a3d872b46
+  | 1111 | http://10.129.230.172/1111 |  | 12955 | 200 | 4206 | 911 | 124 | text/html; charset=utf-8 | 311.781715ms |  |  | a3d87329b
+  | CONTACT | http://10.129.230.172/CONTACT |  | 13046 | 200 | 7890 | 828 | 125 | text/html; charset=utf-8 | 165.21389ms |  |  | a3d8732f6
+  | INTRANET | http://10.129.230.172/INTRANET |  | 13157 | 200 | 3323 | 683 | 117 | text/html; charset=utf-8 | 214.878369ms |  |  | a3d873365
+  | PRODUCTS | http://10.129.230.172/PRODUCTS |  | 13234 | 200 | 5338 | 1307 | 130 | text/html; charset=utf-8 | 342.344254ms |  |  | a3d8733b2
+  | PRODUCT | http://10.129.230.172/PRODUCT |  | 21116 | 500 | 3420 | 774 | 81 | text/html; charset=utf-8 | 326.115026ms |  |  | a3d87527c
+  | 1117 | http://10.129.230.172/1117 |  | 29437 | 200 | 2750 | 506 | 82 | text/html; charset=utf-8 | 305.0535ms |  |  | a3d8772fd
+  | 1116 | http://10.129.230.172/1116 |  | 29436 | 200 | 6739 | 2109 | 168 | text/html; charset=utf-8 | 337.559724ms |  |  | a3d8772fc
+  | 1118 | http://10.129.230.172/1118 |  | 29438 | 200 | 2752 | 506 | 82 | text/html; charset=utf-8 | 328.044773ms |  |  | a3d8772fe
+  | 1148 | http://10.129.230.172/1148 |  | 29441 | 200 | 3313 | 683 | 117 | text/html; charset=utf-8 | 255.376763ms |  |  | a3d877301
+  | 1121 | http://10.129.230.172/1121 |  | 30153 | 200 | 2750 | 506 | 82 | text/html; charset=utf-8 | 357.797768ms |  |  | a3d8775c9
+  | About-us | http://10.129.230.172/About-us |  | 30599 | 200 | 5441 | 1232 | 162 | text/html; charset=utf-8 | 231.244848ms |  |  | a3d877787
+  | Umbraco | http://10.129.230.172/Umbraco |  | 34024 | 200 | 4040 | 710 | 96 | text/html; charset=utf-8 | 231.824053ms |  |  | a3d8784e8
+  | 1113 | http://10.129.230.172/1113 |  | 56104 | 200 | 4271 | 923 | 124 | text/html; charset=utf-8 | 290.474666ms |  |  | a3d87db28
+  | 1109 | http://10.129.230.172/1109 |  | 59145 | 200 | 4039 | 887 | 124 | text/html; charset=utf-8 | 241.761218ms |  |  | a3d87e709
+  | 1110 | http://10.129.230.172/1110 |  | 59146 | 200 | 4176 | 907 | 124 | text/html; charset=utf-8 | 251.6226ms |  |  | a3d87e70a
+  | 1124 | http://10.129.230.172/1124 |  | 59150 | 200 | 4723 | 914 | 152 | text/html; charset=utf-8 | 243.533967ms |  |  | a3d87e70e
+  | 1122 | http://10.129.230.172/1122 |  | 59149 | 200 | 5441 | 1232 | 162 | text/html; charset=utf-8 | 253.89632ms |  |  | a3d87e70d
+  | 1127 | http://10.129.230.172/1127 |  | 59152 | 200 | 5813 | 1234 | 139 | text/html; charset=utf-8 | 2.825311592s |  |  | a3d87e710
+  | 1126 | http://10.129.230.172/1126 |  | 59151 | 200 | 4869 | 1022 | 131 | text/html; charset=utf-8 | 2.844423967s |  |  | a3d87e70f
+  
